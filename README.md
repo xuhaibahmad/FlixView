@@ -1,3 +1,5 @@
+
+
 # FlixView
 
 [ ![Download](https://api.bintray.com/packages/xuhaibahmad/maven/FlixView/images/download.svg) ](https://bintray.com/xuhaibahmad/maven/FlixView/_latestVersion)
@@ -60,7 +62,7 @@ override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
     setContentView(R.layout.main_activity)
     // Each category has multiple content items
-    val contentItems = ListOf(
+    val contentItems = listOf(
         Content(...),
         Content(...),
         Content(...),
